@@ -23,6 +23,23 @@
             ]
           },
           {
+            "group": "Solomon 2.0",
+            "pages": [
+              "nova/conheca",
+              "nova/onde-fica",
+              {
+                "group": "Como fazer",
+                "pages": [
+                  "nova/orcamento-e-anuncios",
+                  "nova/metas",
+                  "nova/paineis-com-ia",
+                  "nova/rotinas",
+                  "nova/voltar-versao"
+                ]
+              }
+            ]
+          },
+          {
             "group": "Integração da loja virtual",
             "pages": [
               "store/orders",
